@@ -1,0 +1,11 @@
+{
+  "claim_id": "2602.15919/table-1",
+  "reported": 75.5,
+  "measured": 78.16,
+  "tolerance": 14.0,
+  "entrypoint": "run.sh",
+  "hardware": "8 vCPU / 16 GiB CPU (Lor VM, standard backend)",
+  "runtime_min": 58,
+  "verdict": "VERIFIED",
+  "note": "reported/measured are the paper's bolded best surrogate (Influence). Full Table 1 (loss/grad/newton/influence) is in the README and in the artifact dataset."
+}

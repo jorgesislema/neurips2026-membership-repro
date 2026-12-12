@@ -1,0 +1,46 @@
+# --- Secretos (nunca subir) ---
+.env
+.env.*
+!.env.example
+*token*
+*.key
+*.pem
+
+# --- Código de los autores (se clona al correr) ---
+upstream/
+
+# --- Datos y corridas pesadas ---
+data/
+cache/
+experiments/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.pkl
+*.tgz
+*.tar
+*.tar.gz
+
+# --- Logs (los completos van a Hugging Face, copiados a results/) ---
+*.log
+!results/**/*.log
+
+# --- Prompts y notas privadas ---
+prompts/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.uv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Editor y sistema ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
